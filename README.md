@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/fable-5-system-prompt-banner.svg" alt="Fable 5 Universal System Prompt" width="100%" />
+</p>
+
 # Fable 5 Universal System Prompt
 
 A production-oriented, portable system prompt for general-purpose AI agents, coding agents, IDE agents, browser agents, API agents, and automation harnesses.
