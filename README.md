@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/fable-5-system-prompt-banner.svg" alt="Fable 5 Universal System Prompt" width="100%" />
+  <img src="assets/project-house-hero.webp" alt="Fable 5 Universal System Prompt" width="100%" />
 </p>
 
 # Fable 5 Universal System Prompt
